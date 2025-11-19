@@ -1,0 +1,13 @@
+backend\LibrarianRole.class
+backend\StudentBookDatabase.class
+backend\database.class
+backend\LibrarianUser.class
+backend\StudentBook.class
+backend\Book.class
+backend\TestLibrarianRole.class
+backend\BookDatabase.class
+backend\TestAdmin.class
+backend\AdminRole.class
+backend\Interface.class
+backend\LibrarianUserDatabase.class
+com\mycompany\librarymanagementsystem\LibraryManagementSystem.class
